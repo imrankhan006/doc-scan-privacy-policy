@@ -1,0 +1,419 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Privacy Policy - DocScanner</title>
+    <meta name="description" content="Privacy Policy for DocScanner - PDF Scanner & Viewer / Converter" />
+    <style>
+        :root {
+            --bg: #f8fafc;
+            --surface: #ffffff;
+            --surface-soft: #f5f7fa;
+            --text: #1e293b;
+            --muted: #64748b;
+            --border: #e2e8f0;
+            --primary: #2563eb;
+            --success: #22c55e;
+            --shadow: 0 12px 32px rgba(15, 23, 42, 0.06);
+            --radius: 20px;
+        }
+
+        * { box-sizing: border-box; }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            margin: 0;
+            font-family: Inter, "Segoe UI", Roboto, Arial, sans-serif;
+            background: linear-gradient(180deg, #eff6ff 0%, var(--bg) 180px);
+            color: var(--text);
+            line-height: 1.65;
+        }
+
+        .container {
+            width: min(980px, calc(100% - 32px));
+            margin: 0 auto;
+            padding: 32px 0 64px;
+        }
+
+        .hero,
+        .card {
+            background: var(--surface);
+            border: 1px solid var(--border);
+            border-radius: var(--radius);
+            box-shadow: var(--shadow);
+        }
+
+        .hero {
+            padding: 36px 28px;
+            margin-bottom: 20px;
+        }
+
+        .badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            padding: 8px 12px;
+            border-radius: 999px;
+            background: #e8f0fe;
+            color: var(--primary);
+            font-size: 13px;
+            font-weight: 700;
+            letter-spacing: 0.02em;
+            margin-bottom: 14px;
+        }
+
+        h1 {
+            margin: 0 0 12px;
+            font-size: clamp(30px, 5vw, 42px);
+            line-height: 1.1;
+        }
+
+        .subtitle {
+            margin: 0;
+            color: var(--muted);
+            font-size: 16px;
+            max-width: 760px;
+        }
+
+        .meta {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 12px;
+            margin-top: 22px;
+        }
+
+        .meta-item {
+            padding: 14px 16px;
+            border-radius: 16px;
+            border: 1px solid var(--border);
+            background: var(--surface-soft);
+        }
+
+        .meta-label {
+            display: block;
+            font-size: 12px;
+            font-weight: 700;
+            color: var(--muted);
+            text-transform: uppercase;
+            letter-spacing: 0.04em;
+            margin-bottom: 4px;
+        }
+
+        .toc {
+            padding: 22px 24px;
+            margin-bottom: 20px;
+        }
+
+        .toc h2,
+        .section h2 {
+            margin: 0 0 14px;
+            font-size: 24px;
+        }
+
+        .toc ul {
+            list-style: none;
+            margin: 0;
+            padding: 0;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 10px;
+        }
+
+        .toc a {
+            display: block;
+            padding: 12px 14px;
+            border-radius: 14px;
+            background: var(--surface-soft);
+            border: 1px solid var(--border);
+            color: var(--text);
+            text-decoration: none;
+            font-weight: 600;
+        }
+
+        .toc a:hover {
+            border-color: #bfdbfe;
+            color: var(--primary);
+        }
+
+        .section {
+            padding: 26px 24px;
+            margin-bottom: 16px;
+        }
+
+        p {
+            margin: 0 0 14px;
+        }
+
+        ul {
+            margin: 0 0 14px 20px;
+            padding: 0;
+        }
+
+        li + li {
+            margin-top: 8px;
+        }
+
+        .note,
+        .highlight {
+            border-radius: 16px;
+            padding: 16px 18px;
+            margin: 16px 0;
+            border: 1px solid var(--border);
+        }
+
+        .highlight {
+            background: #eff6ff;
+        }
+
+        .note {
+            background: #f8fafc;
+        }
+
+        a {
+            color: var(--primary);
+        }
+
+        .footer {
+            text-align: center;
+            color: var(--muted);
+            font-size: 14px;
+            padding-top: 10px;
+        }
+
+        code {
+            background: #eff6ff;
+            border: 1px solid #dbeafe;
+            border-radius: 8px;
+            padding: 2px 6px;
+            font-family: Consolas, "Courier New", monospace;
+            font-size: 0.95em;
+        }
+
+        @media (max-width: 640px) {
+            .container {
+                width: min(100% - 20px, 980px);
+                padding-top: 20px;
+            }
+
+            .hero,
+            .section,
+            .toc {
+                padding: 20px 18px;
+                border-radius: 18px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <main class="container">
+        <section class="hero">
+            <div class="badge">DocScanner Privacy Policy</div>
+            <h1>Privacy Policy</h1>
+            <p class="subtitle">
+                This Privacy Policy explains how <strong>DocScanner – PDF Scanner &amp; Viewer / Converter</strong>
+                handles information when you use the app's scanning, OCR, PDF editing, conversion, compression,
+                merge, split, export, and document viewing features.
+            </p>
+
+            <div class="meta">
+                <div class="meta-item">
+                    <span class="meta-label">Last updated</span>
+                    May 7, 2026
+                </div>
+                <div class="meta-item">
+                    <span class="meta-label">App</span>
+                    DocScanner
+                </div>
+                <div class="meta-item">
+                    <span class="meta-label">Publishing use</span>
+                    GitHub Pages / app store policy link
+                </div>
+            </div>
+        </section>
+
+        <section class="card toc">
+            <h2>Contents</h2>
+            <ul>
+                <li><a href="#summary">1. Summary</a></li>
+                <li><a href="#collect">2. Information We Process</a></li>
+                <li><a href="#permissions">3. Permissions Used by the App</a></li>
+                <li><a href="#ads">4. Advertising and AdMob</a></li>
+                <li><a href="#third-party">5. Third-Party Services</a></li>
+                <li><a href="#storage">6. Document Storage and Retention</a></li>
+                <li><a href="#sharing">7. File Sharing and Exports</a></li>
+                <li><a href="#children">8. Children's Privacy</a></li>
+                <li><a href="#security">9. Security</a></li>
+                <li><a href="#changes">10. Changes to This Policy</a></li>
+                <li><a href="#contact">11. Contact</a></li>
+            </ul>
+        </section>
+
+        <section class="card section" id="summary">
+            <h2>1. Summary</h2>
+            <div class="highlight">
+                <p><strong>In short:</strong> DocScanner is designed as a mostly local, on-device document utility app.</p>
+                <ul>
+                    <li>Scans, previews, OCR results, PDF generation, merge, split, compression, and export operations are intended to run on your device.</li>
+                    <li>The app saves output files to your device storage, including locations such as <code>Documents/DocScanner</code> and <code>Documents/DocScanner/Images</code>.</li>
+                    <li>The app uses <strong>Google AdMob</strong> to display ads. AdMob and Google may process device and advertising-related data according to their own privacy terms.</li>
+                    <li>The app does not require account sign-in.</li>
+                    <li>Based on the current app implementation, the developer does not operate a separate backend service for uploading your documents to the developer's own servers.</li>
+                </ul>
+            </div>
+        </section>
+
+        <section class="card section" id="collect">
+            <h2>2. Information We Process</h2>
+            <p>Depending on how you use the app, DocScanner may process the following categories of information:</p>
+            <ul>
+                <li><strong>Camera input</strong> when you capture document images using the in-app scanner.</li>
+                <li><strong>Files and images you select</strong> from your device through Android's file picker or gallery access flows.</li>
+                <li><strong>Generated content</strong> such as PDFs, exported images, OCR text files, merged files, split files, and compressed files created by the app.</li>
+                <li><strong>Basic file metadata</strong> such as display name, file size, modification date, MIME type, and page counts, used to show document lists and file details inside the app.</li>
+                <li><strong>Advertising-related data</strong> processed by Google AdMob when ads are requested and displayed.</li>
+            </ul>
+
+            <p>
+                The app's OCR functionality uses <strong>Google ML Kit On-Device Text Recognition</strong>.
+                Based on the current implementation, OCR is intended to be performed on the device rather than by a cloud OCR service.
+            </p>
+        </section>
+
+        <section class="card section" id="permissions">
+            <h2>3. Permissions Used by the App</h2>
+            <p>DocScanner may request or use the following Android permissions:</p>
+            <ul>
+                <li><strong>Camera</strong> — used to scan and capture document images.</li>
+                <li><strong>Read storage / file access</strong> — used to open PDFs, images, and other supported files you choose to import or process.</li>
+                <li><strong>Write storage</strong> on older Android versions — used to save generated PDFs, images, and text outputs on legacy Android devices.</li>
+                <li><strong>Internet</strong> — used primarily for loading and serving ads through AdMob.</li>
+                <li><strong>Access network state</strong> — used to support ad loading and connectivity-aware ad behavior.</li>
+            </ul>
+
+            <div class="note">
+                <p>
+                    File and media access is used to let you select files, read selected content, and save app-generated output.
+                    The app does not automatically scan all files on your device outside the locations and content access you provide.
+                </p>
+            </div>
+        </section>
+
+        <section class="card section" id="ads">
+            <h2>4. Advertising and AdMob</h2>
+            <p>
+                DocScanner displays banner ads and may display interstitial ads using <strong>Google Mobile Ads / AdMob</strong>.
+                Ads may appear on app screens and may also be shown after certain successful actions such as save, export, merge, split, or compression flows.
+            </p>
+            <p>
+                When AdMob is used, Google and its partners may collect or process certain information such as device identifiers,
+                advertising identifiers, IP address, approximate location derived from IP, app interactions, diagnostic information,
+                and ad performance data, subject to Google's own policies and SDK behavior.
+            </p>
+            <ul>
+                <li>Google Privacy Policy: <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">https://policies.google.com/privacy</a></li>
+                <li>Google Advertising Technologies: <a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener noreferrer">https://policies.google.com/technologies/ads</a></li>
+                <li>AdMob / Partner Information: <a href="https://support.google.com/admob/answer/6128543" target="_blank" rel="noopener noreferrer">https://support.google.com/admob/answer/6128543</a></li>
+            </ul>
+            <p>
+                Your use of the app means some data may be processed by Google for advertising purposes when ads are requested or displayed.
+            </p>
+        </section>
+
+        <section class="card section" id="third-party">
+            <h2>5. Third-Party Services</h2>
+            <p>DocScanner currently relies on third-party Android libraries and services including:</p>
+            <ul>
+                <li><strong>Google Mobile Ads (AdMob)</strong> for banner and interstitial advertising.</li>
+                <li><strong>Google ML Kit On-Device Text Recognition</strong> for OCR features.</li>
+                <li><strong>Android system storage and file APIs</strong> for file selection, document reading, and saving outputs.</li>
+            </ul>
+            <p>
+                These providers may have their own privacy policies and data handling practices.
+                This Privacy Policy covers the app's own behavior and is not a substitute for third-party terms.
+            </p>
+        </section>
+
+        <section class="card section" id="storage">
+            <h2>6. Document Storage and Retention</h2>
+            <p>
+                Documents and other outputs created by DocScanner are stored on your device.
+                Based on the current implementation, generated files may be saved to locations such as:
+            </p>
+            <ul>
+                <li><code>Documents/DocScanner</code></li>
+                <li><code>Documents/DocScanner/Images</code></li>
+            </ul>
+            <p>
+                Files remain on your device until you delete them, uninstall the app, remove them manually, or clear app data where applicable.
+                Some file access permissions may remain available if you grant persistent document access through Android's Storage Access Framework.
+            </p>
+            <p>
+                The app may list saved documents and display file metadata such as names, size, date modified, file type, and relative paths to help you manage your content.
+            </p>
+        </section>
+
+        <section class="card section" id="sharing">
+            <h2>7. File Sharing and Exports</h2>
+            <p>
+                The app may let you share files using Android's built-in share sheet and file-opening intents.
+                When you choose to share or open a file, the app may provide a content URI through Android's secure file-sharing mechanisms
+                so another app can access the selected file.
+            </p>
+            <p>
+                These actions happen only when you initiate them.
+                Once shared with another app or service, that third party's own privacy practices will apply.
+            </p>
+        </section>
+
+        <section class="card section" id="children">
+            <h2>8. Children's Privacy</h2>
+            <p>
+                DocScanner is not specifically directed to children under 13.
+                If you are a parent or guardian and believe that a child has provided personal information through the app,
+                please use the contact method listed below or the contact details provided on the app listing or repository page.
+            </p>
+        </section>
+
+        <section class="card section" id="security">
+            <h2>9. Security</h2>
+            <p>
+                The developer aims to use reasonable technical measures appropriate to an Android utility app.
+                However, no method of device storage, local processing, or internet transmission is completely secure.
+                You are responsible for protecting access to your device and the files stored on it.
+            </p>
+        </section>
+
+        <section class="card section" id="changes">
+            <h2>10. Changes to This Policy</h2>
+            <p>
+                This Privacy Policy may be updated from time to time to reflect app changes, legal requirements, or advertising and SDK updates.
+                When the policy changes, the updated version may be published at the same URL with a revised "Last updated" date.
+            </p>
+        </section>
+
+        <section class="card section" id="contact">
+            <h2>11. Contact</h2>
+            <p>
+                If you have questions about this Privacy Policy, you can contact the app publisher using the contact details provided
+                in the app store listing, on the GitHub repository, or on the page where this Privacy Policy is published.
+            </p>
+            <div class="note">
+                <p>
+                    <strong>Publishing note:</strong>khannajeem492@gmail.com
+                </p>
+            </div>
+        </section>
+
+        <p class="footer">
+            © 2026 DocScanner. This page is provided for publication on GitHub Pages.
+        </p>
+    </main>
+</body>
+</html>
+
+
+
